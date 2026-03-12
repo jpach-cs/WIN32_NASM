@@ -11,7 +11,7 @@ LIBS     = lib\msvcrt.lib lib\kernel32.lib
 # Flagi
 # -g -F cv8 dla NASM daje PDB dla lld-link
 NASM_FLAGS = -f win32 -g -F cv8
-LINK_FLAGS = /SUBSYSTEM:CONSOLE /ENTRY:main /NODEFAULTLIB /DEBUG /PDB:$(OBJ_DIR)\main.pdb
+LINK_FLAGS = /SUBSYSTEM:CONSOLE /ENTRY:main /NODEFAULTLIB /DYNAMICBASE:NO /DEBUG /PDB:$(OBJ_DIR)\main.pdb
 
 # --- Reguły budowania ---
 all: main.exe

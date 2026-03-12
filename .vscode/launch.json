@@ -5,12 +5,14 @@
             "name": "(lld-link) Debug",
             "type": "cppvsdbg",
             "request": "launch",
+            "preLaunchTask": "build",
             "program": "${workspaceFolder}/build32/main.exe",
             "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
             "environment": [],
-            "externalConsole": true
+            "externalConsole": false,   // KLUCZOWE: zmień z true na false
+            "console": "integratedTerminal"
         }
     ]
 }
